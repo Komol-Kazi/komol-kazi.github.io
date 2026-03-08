@@ -1,0 +1,37 @@
+# Assets Folder - Quick Guide
+
+## Required Files to Add
+
+### 1. Profile Photo
+- **Filename:** `profile.jpg` or `profile.png`
+- **Recommended size:** 500x500px (square)
+- **Format:** JPG or PNG
+- **Purpose:** Your main profile picture displayed in the hero section
+
+### 2. CV/Resume
+- **Filename:** `CV.pdf`
+- **Format:** PDF
+- **Purpose:** Downloadable resume for visitors
+- **Note:** Update the filename in index.html if you use a different name
+
+### 3. Project Images (Optional)
+- **Filenames:** `project1.jpg`, `project2.jpg`, `project3.jpg`
+- **Recommended size:** 800x500px (16:10 ratio)
+- **Format:** JPG or PNG
+- **Purpose:** Screenshots or images of your projects
+
+## How to Add Files
+
+1. Copy your profile photo to this folder and rename it to `profile.jpg`
+2. Copy your CV to this folder and rename it to `CV.pdf`
+3. (Optional) Add project screenshots as `project1.jpg`, `project2.jpg`, etc.
+
+## Notes
+
+- If files are missing, placeholder images will be shown
+- You can use different filenames, just update the paths in `index.html`
+- Keep image sizes reasonable (< 1MB each) for faster loading
+
+---
+
+**Current folder status:** Empty - Please add your files!
